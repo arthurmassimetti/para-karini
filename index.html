@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Para Karini</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="claude:search" content="Presente de Natal em forma de site, feito para abrir no celular. A pessoa toca numa caixa de presente, segue uma fita pintada por fotos e histórias de um casal ao longo de 2026 e chega a uma árvore de Natal com 24 bolinhas de foto para tocar. Visual vermelho, verde e amarelo inspirado em letreiro popular pintado à mão. Também: cartão de Natal animado, álbum de namoro, calendário do advento.">
+<style>
+/* Identidade: o carro pintado à mão da primeira foto deles. Fita de 4 listras que sai do laço, atravessa a história e vira a guirlanda da árvore. */
+@font-face{font-family:Shrikhand;src:url(fontes/shrikhand.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(fontes/alegreya-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(fontes/alegreya-400i.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(fontes/alegreya-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{color-scheme:dark;--verm:#b4231b;--verm2:#86150f;--vinho:#3a0a13;--amar:#ffc437;--turq:#38b8a9;--cob:#1f4fa3;--pinho:#11643f;--branco:#fff;--fundo:var(--verm)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;background:var(--verm)}
+body{margin:0;background:var(--verm);color:var(--branco);font:400 19px/1.5 "Alegreya Sans",Candara,"Segoe UI",sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+h1,h2,h3{font:400 38px/1.05 Shrikhand,"Arial Black",serif;margin:0;color:var(--amar);text-wrap:balance}
+p{margin:0;text-wrap:pretty}img{display:block;max-width:100%;height:auto}
+button{font:700 19px/1.2 "Alegreya Sans",Candara,sans-serif;color:inherit;cursor:pointer;border:0;-webkit-tap-highlight-color:transparent}
+.placa{background:var(--amar);color:var(--vinho);padding:15px 26px;min-height:52px;border-radius:6px;box-shadow:0 5px 0 var(--vinho)}
+.placa:active{transform:translateY(4px);box-shadow:0 1px 0 var(--vinho)}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#presente{position:relative;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto auto;justify-items:center;align-items:end;padding:34px 20px 34px;overflow:hidden;text-align:center;isolation:isolate}
+#presente h1{font-size:clamp(46px,14.5vw,76px);line-height:.98;text-shadow:3px 3px 0 var(--vinho),6px 6px 0 var(--cob);transform:rotate(-4deg)}
+#presente svg.cx{width:min(100%,430px,50svh);height:auto;overflow:visible}
+#presente p{font-size:21px;margin:18px 0 20px}
+.raios{position:absolute;inset:-20%;z-index:-1;background:repeating-conic-gradient(from 0deg at 50% 58%,#c9382b 0 9deg,transparent 9deg 18deg);opacity:.55}
+#tampa,#laco,#cartao{transition:transform 1.1s cubic-bezier(.2,.7,.2,1),opacity .7s .35s}
+.aberto #tampa,.aberto #laco{transform:translate(70px,-330px) rotate(24deg);opacity:0}
+.aberto #cartao{transform:translate(-60px,-120px) rotate(-20deg);opacity:0}
+#brilho{transform-origin:195px 200px;transform:scale(0);transition:transform .9s .15s cubic-bezier(.2,.8,.3,1)}
+.aberto #brilho{transform:scale(1)}
+#abrir{transition:opacity .3s}.aberto #abrir{opacity:0}
+</style>
+<section id="presente" aria-label="Presente fechado">
+  <div class="raios" aria-hidden="true"></div>
+  <h1>Feliz Natal,<br>Karini</h1>
+  <svg class="cx" viewBox="0 0 390 440" role="img" aria-label="Caixa de presente turquesa com laço listrado">
+    <g id="brilho"><path fill="#ffc437" d="M195 200 90-60 150-90zM195 200 240-100 300-70zM195 200-20 20 20-30zM195 200 370-20 410 30zM195 200-60 120-55 60zM195 200 445 70 450 130z"/><circle cx="195" cy="196" r="96" fill="#ffe08a"/></g>
+    <ellipse cx="197" cy="420" rx="168" ry="14" fill="#6d0f0a"/>
+    <path fill="#38b8a9" d="M62 196h266v216H62z"/><path fill="#269182" d="M262 196h66v216h-66z"/>
+    <path fill="#1c7467" d="M62 196h266v16H62z"/>
+    <g fill="none" stroke-linecap="round"><g stroke="#1f4fa3" stroke-width="7"><path d="M84 388c0-52 40-34 40-74 0-22-30-22-28-2"/><path d="M306 388c0-52-40-34-40-74 0-22 30-22 28-2"/></g><g stroke="#b4231b" stroke-width="5"><path d="M96 396c22-4 36-14 40-34"/><path d="M294 396c-22-4-36-14-40-34"/></g></g>
+    <g fill="#ffc437"><path id="est" d="m106 236 5 13 14 1-11 9 4 13-12-8-12 8 4-13-11-9 14-1z"/><use href="#est" x="178"/></g>
+    <g class="listras" data-d="M195 196V412"></g>
+    <g id="tampa"><path fill="#6d0f0a" opacity=".35" d="M58 206h274v10H58z"/><path fill="#4bcbbb" d="M48 152h294v54H48z"/><path fill="#2ea393" d="M268 152h74v54h-74z"/><path fill="#fff" opacity=".35" d="M48 152h294v5H48z"/><g class="listras" data-d="M195 152V206"></g></g>
+    <g id="laco"><g class="listras" data-d="M195 146C160 60 74 48 66 96c-6 38 74 58 129 50"></g><g class="listras" data-d="M195 146C230 60 316 48 324 96c6 38-74 58-129 50"></g><g class="listras" data-d="M192 146c-18 34-46 40-66 82"></g><g class="listras" data-d="M198 146c18 34 46 40 66 82"></g><rect x="172" y="122" width="46" height="46" rx="12" fill="#b4231b"/><path fill="#fff" opacity=".3" d="M176 128h38v5h-38z"/></g>
+    <g id="cartao"><path d="M214 160q36 34 20 74" fill="none" stroke="#fff" stroke-width="2.5"/><g transform="rotate(7 240 292)"><path fill="#6d0f0a" opacity=".4" d="M172 246h152v104H172z"/><path fill="#fff" d="M164 238h152v104H164z"/><circle cx="234" cy="250" r="5" fill="#269182"/><g fill="#3a0a13" text-anchor="middle"><text x="240" y="280" font-family="Alegreya Sans,sans-serif" font-size="17">para</text><text x="240" y="308" font-family="Shrikhand,serif" font-size="31" fill="#b4231b">Karini</text><text x="240" y="330" font-family="Alegreya Sans,sans-serif" font-size="17">do seu Arthur</text></g></g></g>
+  </svg>
+  <p>Amor, esse aqui é para abrir com calma.</p>
+  <button class="placa" id="abrir">Abrir meu presente</button>
+</section>
+
+<main id="historia">
+<style>
+.cap{position:relative;padding:64px 22px 66px;min-height:88svh;display:grid;align-content:center;gap:30px;isolation:isolate;background:var(--fundo)}
+.cap>*{max-width:560px;width:100%;margin-inline:auto}
+.cap h2{text-shadow:3px 3px 0 rgba(40,4,10,.55)}
+.cap .txt{display:grid;gap:12px;background:var(--fundo);padding-block:14px;box-shadow:0 0 0 10px var(--fundo)}
+.fita{position:absolute;inset:-1px 0;width:100%;max-width:none!important;height:calc(100% + 2px);z-index:-1}
+.foto{margin:0;background:#fff;color:var(--vinho);padding:9px 9px 0;box-shadow:7px 9px 0 rgba(40,4,10,.42);width:var(--w,82%);justify-self:var(--j,center);transform:rotate(var(--r,-2deg))}
+.foto figcaption{font:400 19px/1 Shrikhand,serif;padding:11px 4px 13px;text-align:center}
+.par{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}.par .foto{width:100%}
+.foto.sobe{margin-top:-46px}
+@media(min-width:820px){.cap{grid-template-columns:1fr 1fr;column-gap:56px;padding-inline:max(5vw,calc(50vw - 540px))}.cap>*{margin:0}.cap>.txt{align-self:center}.cap .largo{grid-column:1/-1;max-width:none}h2{font-size:50px}body{font-size:21px}}
+</style>
+<style>
+.quatro{display:grid;grid-template-columns:1fr 1fr;gap:16px 14px}.quatro .foto{width:100%}.quatro img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.enf{position:absolute;left:0;top:0;width:100%!important;max-width:none!important;height:auto;margin:0!important;z-index:-1}
+.festa{--fundo:#11643f;padding-top:150px}
+.mar{--fundo:#0c6a67;padding-block:110px 100px;overflow:hidden}
+.mar .onda{position:absolute;left:0;width:100%!important;max-width:none!important;height:46px;margin:0!important;z-index:-1}
+.palco{--fundo:#1b3d86;overflow:hidden}.palco>.txt{background:none;box-shadow:none;padding-right:34px}
+.palco .luzes{position:absolute;inset:0;width:100%!important;max-width:none!important;height:100%;margin:0!important;z-index:-1}
+.sorrisos{padding-inline:0;align-content:center}.sorrisos>.txt{padding-inline:22px}
+.tira{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 22px 20px;max-width:none!important;scrollbar-width:none;overscroll-behavior-x:contain}.tira::-webkit-scrollbar{display:none}
+.tira .foto{flex:0 0 min(66vw,290px);width:auto;scroll-snap-align:center;transform:rotate(var(--r,-1.5deg))}.tira img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.hoje{--fundo:#3a0a13}
+.contas{--fundo:#3a0a13}.contas dl{margin:0;display:grid;gap:20px}.contas dl>div{background:var(--fundo);box-shadow:0 0 0 6px var(--fundo)}
+.contas dt{font:400 clamp(54px,17vw,92px)/.95 Shrikhand,serif;color:var(--n);text-shadow:4px 4px 0 #1d0409}.contas dd{margin:4px 0 0;font-size:20px;line-height:1.35}
+@media(min-width:820px){.sorrisos{grid-template-columns:1fr}.sorrisos>.txt{max-width:620px;margin-inline:auto;text-align:center}.tira{justify-content:safe center}}
+</style>
+
+
+<section class="cap" id="marco"><svg class="fita" data-de="50" data-ate="14"></svg>
+  <div class="txt"><h2>Em março eu fui conferir se você era engraçada</h2><p>SESC Ipiranga, 24 de março. A gente ainda estava se conhecendo e eu tinha uma dúvida séria: será que ela é engraçada mesmo?</p><p>Aí você achou esse carro pintado, fechou os olhos e fez essa pose. Acabou a dúvida.</p></div>
+  <figure class="foto" style="--w:94%;--j:center;--r:-2deg"><img src="fotos/002.jpg" width="1036" height="777" alt="Karini sorrindo de olhos fechados, encostada em um carro todo pintado à mão" loading=lazy decoding="async"><figcaption>24 de março</figcaption></figure>
+</section>
+<section class="cap" id="maio"><svg class="fita" data-de="14" data-ate="86"></svg>
+  <div class="txt"><h2>Maio foi o mês das primeiras vezes</h2><p>Primeira vez com a sua família, em Peruíbe. Primeiro dia da sua kitnet, vazia e pronta para uma vida nova. Primeiro rodeio da minha vida. E primeira balada de peruca, que a gente nem conseguiu entrar.</p></div>
+  <div class="quatro"><figure class="foto" style="--w:82%;--j:center;--r:-2.5deg"><img src="fotos/016.jpg" width="777" height="1036" alt="Os dois com barcos e montanhas ao fundo" loading=lazy decoding="async"><figcaption>Peruíbe</figcaption></figure><figure class="foto" style="--w:82%;--j:center;--r:2deg"><img src="fotos/028.jpg" width="777" height="1036" alt="Karini de moletom na kitnet quase vazia" loading=lazy decoding="async"><figcaption>sua kitnet</figcaption></figure><figure class="foto" style="--w:82%;--j:center;--r:1.5deg"><img src="fotos/036.jpg" width="777" height="1036" alt="Os dois de chapéu no rodeio" loading=lazy decoding="async"><figcaption>o rodeio</figcaption></figure><figure class="foto" style="--w:82%;--j:center;--r:-2deg"><img src="fotos/052.jpg" width="777" height="1036" alt="Os dois de peruca roxa na calçada" loading=lazy decoding="async"><figcaption>as perucas</figcaption></figure></div>
+</section>
+<section class="cap festa" id="junho"><svg class="enf" viewBox="0 0 390 130" aria-hidden="true"><path d="M0 10Q195 70 390 10" fill="none" stroke="#fff" stroke-width="1.6"/><path transform="rotate(15.6 18 15.3)" fill="#ffc437" d="M6 15.3h24v32l-12-10-12 10z"/><path transform="rotate(12.8 51 23.6)" fill="#38b8a9" d="M39 23.6h24v32l-12-10-12 10z"/><path transform="rotate(9.9 84 30.3)" fill="#fff" d="M72 30.3h24v32l-12-10-12 10z"/><path transform="rotate(7.0 117 35.2)" fill="#1f4fa3" d="M105 35.2h24v32l-12-10-12 10z"/><path transform="rotate(4.1 150 38.4)" fill="#b4231b" d="M138 38.4h24v32l-12-10-12 10z"/><path transform="rotate(1.1 183 39.9)" fill="#ffc437" d="M171 39.9h24v32l-12-10-12 10z"/><path transform="rotate(-1.9 216 39.7)" fill="#38b8a9" d="M204 39.7h24v32l-12-10-12 10z"/><path transform="rotate(-4.9 249 37.7)" fill="#fff" d="M237 37.7h24v32l-12-10-12 10z"/><path transform="rotate(-7.8 282 34.0)" fill="#1f4fa3" d="M270 34.0h24v32l-12-10-12 10z"/><path transform="rotate(-10.7 315 28.6)" fill="#b4231b" d="M303 28.6h24v32l-12-10-12 10z"/><path transform="rotate(-13.6 348 21.5)" fill="#ffc437" d="M336 21.5h24v32l-12-10-12 10z"/><path d="M0 44Q195 112 390 44" fill="none" stroke="#fff" stroke-width="1.6"/><path transform="rotate(16.3 31 54.0)" fill="#fff" d="M19 54.0h24v32l-12-10-12 10z"/><path transform="rotate(13.2 64 62.7)" fill="#1f4fa3" d="M52 62.7h24v32l-12-10-12 10z"/><path transform="rotate(9.9 97 69.4)" fill="#b4231b" d="M85 69.4h24v32l-12-10-12 10z"/><path transform="rotate(6.6 130 74.2)" fill="#ffc437" d="M118 74.2h24v32l-12-10-12 10z"/><path transform="rotate(3.3 163 77.1)" fill="#38b8a9" d="M151 77.1h24v32l-12-10-12 10z"/><path transform="rotate(-0.1 196 78.0)" fill="#fff" d="M184 78.0h24v32l-12-10-12 10z"/><path transform="rotate(-3.5 229 77.0)" fill="#1f4fa3" d="M217 77.0h24v32l-12-10-12 10z"/><path transform="rotate(-6.8 262 74.0)" fill="#b4231b" d="M250 74.0h24v32l-12-10-12 10z"/><path transform="rotate(-10.1 295 69.1)" fill="#ffc437" d="M283 69.1h24v32l-12-10-12 10z"/><path transform="rotate(-13.4 328 62.2)" fill="#38b8a9" d="M316 62.2h24v32l-12-10-12 10z"/><path transform="rotate(-16.5 361 53.4)" fill="#fff" d="M349 53.4h24v32l-12-10-12 10z"/></svg>
+<svg class="fita" data-de="86" data-ate="84"></svg>
+  <div class="txt"><h2>Em junho eu virei da família</h2><p>Seu aniversário, jogo da Copa, bandeirinha, bolo e fogueira. Eu cheguei para conhecer a família inteira e saí de lá me sentindo parte dela.</p><p>Foi um dos momentos mais especiais do meu ano, e aconteceu no seu dia.</p></div>
+  <figure class="foto" style="--w:80%;--j:start;--r:-2deg"><img src="fotos/069.jpg" width="777" height="1036" alt="Karini, de vestido caipira, dá um beijo no rosto do Arthur" loading=lazy decoding="async"><figcaption>13 de junho</figcaption></figure>
+</section>
+<section class="cap mar" id="agosto"><svg class="onda" style="top:-1px" viewBox="0 0 390 46" preserveAspectRatio="none" aria-hidden="true"><path fill="#11643f" d="M0 0h390v22q-24 20-49 0t-49 0-49 0-49 0-48 0-49 0-49 0-48 0z"/></svg><svg class="fita" data-de="84" data-ate="92"></svg>
+  <figure class="foto" style="--w:100%;--j:center;--r:1.5deg"><img src="fotos/197.jpg" width="1036" height="583" alt="Os dois sentados na areia no fim da tarde" loading=lazy decoding="async"><figcaption>fim de tarde na ilha</figcaption></figure>
+  <div class="txt"><h2>Em agosto eu te pedi em namoro</h2><p>Eu fui para Ilhabela com uma pergunta guardada. Antes dela, a gente andou demais, viu lugar lindo e comeu o melhor bobó de camarão.</p><p>Você disse sim. Desde aquele dia eu tenho o melhor título do mundo, que é ser seu namorado.</p></div>
+  <figure class="foto" style="--w:68%;--j:start;--r:-3deg"><img src="fotos/209.jpg" width="777" height="1036" alt="Karini sorrindo no restaurante, à noite" loading=lazy decoding="async"><figcaption>15 de agosto</figcaption></figure>
+</section>
+<section class="cap palco" id="novembro"><svg class="luzes" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" opacity=".09" d="M8-2 30 102H88zM96-2 8 102h62z"/></svg><svg class="fita" data-de="92" data-ate="88"></svg>
+  <div class="txt"><h2>Em novembro você fez história</h2><p>Primeiro eu te vi da plateia, no palco da Prefeitura, apresentando o Prato Consciente. Depois eu te vi da casa da minha vó, grudado na TV, quando você virou a primeira da DRE Brasilândia a ganhar o prêmio.</p><p>Às 15h15 chegou a sua mensagem: “Ganhei mor”. Eu já estava chorando.</p></div>
+  <figure class="foto" style="--w:90%;--j:start;--r:-1.5deg"><img src="fotos/248.jpg" width="777" height="644" alt="Karini no palco, de microfone, apresentando o projeto" loading=lazy decoding="async"><figcaption>22 de outubro</figcaption></figure>
+  <figure class="foto" style="--w:74%;--j:start;--r:2deg"><img src="fotos/265.jpg" width="846" height="635" alt="A premiação passando na TV" loading=lazy decoding="async"><figcaption>12 de novembro</figcaption></figure>
+</section>
+<section class="cap sorrisos" id="sorrisos"><svg class="fita" data-de="88" data-ate="50"></svg>
+  <div class="txt"><h2>Quando você ri de verdade, você fecha os olhos</h2><p>São 310 fotos no nosso álbum. Tem sorriso de foto, e tem esse aqui. Passa para o lado, eu tenho provas:</p></div>
+  <div class="tira" tabindex="0" aria-label="Fotos da Karini rindo de olhos fechados"><figure class="foto" style="--w:82%;--j:center;--r:-2deg"><img src="fotos/000.jpg" width="1036" height="777" alt="Karini rindo de olhos fechados ao lado do carro pintado" loading=lazy decoding="async"><figcaption>março</figcaption></figure><figure class="foto" style="--w:82%;--j:center;--r:1.5deg"><img src="fotos/024.jpg" width="777" height="1036" alt="Karini rindo de olhos fechados com dois balões" loading=lazy decoding="async"><figcaption>maio</figcaption></figure><figure class="foto" style="--w:82%;--j:center;--r:-2deg"><img src="fotos/041.jpg" width="777" height="1036" alt="Karini rindo de olhos fechados com um prato de lanche" loading=lazy decoding="async"><figcaption>maio, 3h45</figcaption></figure><figure class="foto" style="--w:82%;--j:center;--r:1.5deg"><img src="fotos/145.jpg" width="777" height="1036" alt="Karini rindo de olhos fechados na frente do ipê rosa" loading=lazy decoding="async"><figcaption>julho</figcaption></figure><figure class="foto" style="--w:82%;--j:center;--r:-2deg"><img src="fotos/268.jpg" width="777" height="1036" alt="Karini rindo de olhos fechados com uma caneca rosa" loading=lazy decoding="async"><figcaption>novembro</figcaption></figure><figure class="foto" style="--w:82%;--j:center;--r:1.5deg"><img src="fotos/270.jpg" width="846" height="635" alt="Karini rindo de olhos fechados na festa" loading=lazy decoding="async"><figcaption>novembro</figcaption></figure></div>
+</section>
+<!--NUMEROS-->
+<section class="cap hoje" id="dezembro"><svg class="fita" data-de="50" data-ate="50"></svg>
+  <figure class="foto" style="--w:78%;--j:center;--r:2deg"><img src="fotos/298.jpg" width="635" height="846" alt="Os dois sorrindo, ela segurando uma flor" loading=lazy decoding="async"><figcaption>9 de dezembro</figcaption></figure>
+  <div class="txt"><h2>E em dezembro eu montei uma árvore</h2><p>Coloquei 24 dias nossos nela, um em cada bolinha. Eu só preciso que você acenda.</p></div>
+</section>
+
+</main>
+
+<section id="arvore" aria-label="Árvore de Natal">
+<style>
+#arvore{position:relative;background:var(--vinho);padding:22px 12px 40px;min-height:100svh;display:grid;justify-items:center;align-content:start;gap:4px;overflow:hidden;text-align:center}
+#arvore>.fita{height:190px;z-index:0;inset:0 0 auto}
+.letreiro{position:relative;background:var(--verm);padding:12px 24px 11px;border-radius:7px;box-shadow:inset 0 0 0 4px var(--verm),inset 0 0 0 6px var(--amar),0 6px 0 #1d0409}
+.letreiro h2{font-size:33px;text-shadow:2px 2px 0 var(--vinho)}
+.letreiro .dica{min-height:28px;line-height:28px}
+#cena{position:relative;width:min(100%,520px,calc((100svh - 150px)*.512));min-width:300px;aspect-ratio:390/762}
+#cena svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.bola{position:absolute;width:15.4%;aspect-ratio:1;transform:translate(-50%,-50%) scale(1);padding:0;border-radius:50%;background:var(--c) center/cover;border:3px solid var(--c);box-shadow:0 5px 0 rgba(12,30,18,.55);transition:transform .5s cubic-bezier(.3,1.6,.5,1) var(--t)}
+.bola::before{content:"";position:absolute;left:50%;top:-9px;width:12px;height:8px;margin-left:-6px;background:#ffd66b;border-radius:3px 3px 0 0}
+.bola::after{content:"";position:absolute;inset:-3px;border-radius:50%;background:radial-gradient(circle at 30% 24%,rgba(255,255,255,.75) 0 7%,transparent 16%),linear-gradient(200deg,transparent 58%,rgba(20,0,6,.42))}
+.bola.vista{box-shadow:0 0 0 3px #ffe9a8,0 0 16px 6px rgba(255,205,90,.75)}
+.apagada .bola{transform:translate(-50%,-50%) scale(0)}
+.luz{opacity:.18;transition:opacity .4s}
+#cena:not(.apagada) .luz{opacity:1;animation:pisca 2.6s infinite var(--a)}
+@keyframes pisca{50%{opacity:.28}}
+#estrela{transition:fill .5s}#halo{opacity:0;transition:opacity .8s}
+#cena:not(.apagada) #halo{opacity:1}.apagada #estrela{fill:#a27a2a}
+#acender{position:absolute;left:50%;top:56%;transform:translate(-50%,-50%);white-space:nowrap}#acender:active{transform:translate(-50%,-46%)}
+#ultimo{position:absolute;left:73%;top:88.2%;width:25%;height:12%;background:none;padding:0}
+#ultimo svg{overflow:visible}#ultimo.pronto svg{animation:pula 1.5s infinite}
+@keyframes pula{0%,60%,100%{transform:none}30%{transform:translateY(-9px) rotate(-3deg)}}
+</style>
+  <svg class="fita" data-de="50" data-ate="50"></svg>
+  <div class="letreiro"><h2>Nossa árvore</h2><p class="dica" id="dica" role="status">Cada bolinha guarda um dia nosso.</p></div>
+  <div id="cena" class="apagada"><svg id="pinheiro" viewBox="0 0 390 762" aria-hidden="true"></svg><button class="placa" id="acender">Acender a árvore</button>
+    <button id="ultimo" aria-label="Abrir o último presente" hidden><svg viewBox="0 0 98 92" aria-hidden="true"><path fill="#b4231b" d="M6 32h86v58H6z"/><path fill="#86150f" d="M70 32h22v58H70z"/><path fill="#d2352b" d="M0 20h98v20H0z"/><path fill="#a81f17" d="M72 20h26v20H72z"/><path fill="#ffc437" d="M42 20h14v70H42z"/><path fill="none" stroke="#ffc437" stroke-width="7" d="M49 20C36-6 8 0 14 12s25 9 35 8c10 1 29 4 35-8S62-6 49 20z"/></svg></button>
+  </div>
+</section>
+
+<style>
+dialog{border:0;padding:0;margin:0;width:100%;max-width:none;height:100dvh;max-height:none;background:var(--vinho);color:#fff}
+dialog::backdrop{background:rgba(20,2,6,.8)}
+#ver[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto auto}
+.barra{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 14px}
+.barra span{font:400 19px/1 Shrikhand,serif;color:var(--amar)}
+.fecha{background:var(--branco);color:var(--vinho);padding:10px 16px;min-height:44px;border-radius:6px}
+#rolo{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:0;scrollbar-width:none;overscroll-behavior-x:contain}
+#rolo::-webkit-scrollbar{display:none}
+#rolo figure{flex:0 0 100%;scroll-snap-align:center;margin:0;padding:4px 16px 12px;display:grid;place-items:center;height:100%}
+#rolo img{max-height:100%;max-width:100%;width:auto;height:auto;min-height:0;border:7px solid #fff;object-fit:contain}
+.pontos{display:flex;justify-content:center;gap:8px;height:12px}.pontos i{width:9px;height:9px;border-radius:50%;background:#fff;opacity:.35}.pontos i.on{opacity:1;background:var(--amar)}
+.conta{padding:10px 22px 4px;max-width:640px;margin-inline:auto;max-height:38dvh;overflow:auto;width:100%}
+.conta h3{font-size:29px;margin-bottom:6px}
+.vai{display:flex;gap:12px;padding:12px 16px calc(14px + env(safe-area-inset-bottom,0px));max-width:640px;width:100%;margin-inline:auto}
+.vai button{flex:1;min-height:50px;border-radius:6px;background:var(--pinho);box-shadow:0 4px 0 #062b1a}.vai button:last-child{background:var(--amar);color:var(--vinho);box-shadow:0 4px 0 #1d0409}
+#carta{background:var(--verm);overflow:auto}
+#carta .papel{background:#fff;color:var(--vinho);max-width:620px;margin:22px auto 34px;width:calc(100% - 32px);padding:26px 24px 30px;box-shadow:8px 10px 0 rgba(40,4,10,.42);display:grid;gap:15px}
+#carta h2{color:var(--verm);font-size:40px}#carta .ass{font:400 34px/1 Shrikhand,serif;color:var(--verm);margin-top:4px}
+#som{position:fixed;right:12px;top:12px;z-index:5;width:46px;height:46px;border-radius:50%;background:var(--vinho);padding:11px}
+#som svg{width:24px;height:24px;display:block}#som .x{display:none}#som[aria-pressed=false] .x{display:inline}
+</style>
+<dialog id="ver" aria-labelledby="vtit"><div class="barra"><span id="vdata"></span><button class="fecha" id="vfecha">Voltar para a árvore</button></div><div id="rolo" tabindex="0" aria-label="Fotos deste dia"></div><div><div class="pontos" id="pontos"></div><div class="conta"><h3 id="vtit"></h3><p id="vtxt"></p></div></div><div class="vai"><button id="vant">Anterior</button><button id="vprox">Próxima</button></div></dialog>
+<dialog id="carta" aria-label="Carta do Arthur"><div class="barra"><span></span><button class="fecha" id="cfecha">Voltar para a árvore</button></div><div class="papel"><h2>Karini,</h2>
+<p>Para montar isso aqui eu fui atrás da nossa conversa e das nossas fotos, desde março. E confirmei uma coisa que eu já desconfiava: 2026 inteiro tem você dentro.</p>
+<p>Eu vi você começar uma vida nova numa kitnet vazia. Vi você estudar, trabalhar, pegar ônibus lotado e ainda subir num palco e fazer história. E na semana mais corrida de todas, você ainda achou tempo de apadrinhar uma criança para dar um presente de Natal. Essa é você.</p>
+<p>Todos os dias eu rezava por uma mulher maravilhosa, e Deus me deu uma duas vezes melhor do que eu pedi.</p>
+<p>Em novembro eu te contei que fiquei vendo vídeo de casamento e chorando antes de dormir. Você respondeu: “eu amo imaginar a gente se casando”. Eu guardei essa frase.</p>
+<p>Obrigado por me dar uma família a mais, por levar lanche para mim às 3h45 da manhã e por ter dito sim em Ilhabela.</p>
+<p>Esse é o nosso primeiro Natal juntos. Eu quero todos os outros.</p>
+<p>Te amo muito. De dedinho.</p>
+<p class="ass">Arthur</p></div></dialog>
+<button id="som" aria-pressed="true" aria-label="Música" hidden><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5" fill="#fff"/><circle cx="16.5" cy="16" r="2.5" fill="#fff"/><path class="x" d="M3 3l18 18" stroke="#ffc437"/></svg></button>
+
+<script src="momentos.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)], NS='http://www.w3.org/2000/svg';
+const LISTRAS=[['#1f4fa3',26],['#ffc437',19],['#38b8a9',11],['#fff',4]];
+const listra=(d,k=1,cap='butt')=>LISTRAS.map(([c,w])=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w*k}" stroke-linecap="${cap}" vector-effect="non-scaling-stroke"/>`).join('');
+$$('.listras').forEach(g=>g.innerHTML=listra(g.dataset.d,1.15).replaceAll(' vector-effect="non-scaling-stroke"',''));
+$$('.fita').forEach(s=>{const a=s.dataset.de,b=s.dataset.ate;s.setAttribute('viewBox','0 0 100 100');s.setAttribute('preserveAspectRatio','none');s.setAttribute('aria-hidden','true');s.innerHTML=listra(`M${a} -1C${a} 46 ${b} 54 ${b} 101`)});
+
+/* ---------- pinheiro ---------- */
+const AND=[[74,212,12,78,4],[152,322,38,112,5],[252,434,64,144,6],[362,552,92,170,7],[474,668,114,188,8]];
+const andar=([y0,y1,a,b,n],dx=0,dy=0)=>{let d=`M${195-a+dx} ${y0+dy}Q${195-(a+b)/2+10+dx} ${(y0+y1)/2+18+dy} ${195-b+dx} ${y1-14+dy}`;const p=2*b/n;for(let i=0;i<n;i++){const x=195-b+p*i;d+=`Q${x+p/2+dx} ${y1+16+dy+(i%2?4:0)} ${x+p+dx} ${y1-14+dy}`}return d+`Q${195+(a+b)/2-10+dx} ${(y0+y1)/2+18+dy} ${195+a+dx} ${y0+dy}Z`};
+let sorte=7;const rnd=()=>(sorte=(sorte*16807)%2147483647)/2147483647;
+const V=['#0b4a2e','#0e5636','#11643f','#147048','#187c50'];
+let s=`<defs>${AND.map((t,i)=>`<clipPath id="k${i}"><path d="${andar(t)}"/></clipPath>`).join('')}<radialGradient id="h"><stop offset="0" stop-color="#ffd76a" stop-opacity=".75"/><stop offset="1" stop-color="#ffd76a" stop-opacity="0"/></radialGradient></defs>`;
+s+=`<ellipse cx="195" cy="746" rx="190" ry="15" fill="#24050b"/><path fill="#6a3a22" d="M174 650h42v66h-42z"/><path fill="#4b2616" d="M198 650h18v66h-18z"/><path fill="#ffc437" d="M140 700h110l-12 46h-86z"/><path fill="#d99a14" d="M212 700h38l-12 46h-30z"/><path fill="#b4231b" d="M136 692h118v14H136z"/><path fill="none" stroke="#1f4fa3" stroke-width="4" stroke-linecap="round" d="M156 734c8-18 18-18 20-6m58 6c-8-18-18-18-20-6"/>`;
+for(let i=AND.length-1;i>=0;i--){const t=AND[i],[y0,y1,a,b]=t;
+  s+=`<path d="${andar(t)}" fill="${V[4-i]}"/><g clip-path="url(#k${i})">`;
+  let f='';for(let k=0;k<34+i*12;k++){const y=y0+rnd()*(y1-y0),w=a+(b-a)*(y-y0)/(y1-y0),x=195+(rnd()*2-1)*w,l=8+rnd()*10,q=(x-195)/w*9;f+=`M${x.toFixed(1)} ${y.toFixed(1)}q${(q*.4).toFixed(1)} ${(l*.6).toFixed(1)} ${q.toFixed(1)} ${l.toFixed(1)}`}
+  s+=`<path d="${f}" fill="none" stroke="#2d9a68" stroke-width="2.4" stroke-linecap="round" opacity=".55"/>`;
+  if(i)s+=`<path d="${andar(AND[i-1],0,15)}" fill="#052c1a" opacity=".5"/>`;
+  const gy=y0+(y1-y0)*.6,gw=b+10;s+=listra(`M${195-gw} ${gy-20}Q195 ${gy+52} ${195+gw} ${gy+2}`,.62).replaceAll(' vector-effect="non-scaling-stroke"','')+`</g>`;
+}
+const cor=['#ffd35c','#ff6a55','#63e0d0','#fff'];
+AND.forEach(([y0,y1,a,b,n],i)=>{const p=2*b/n;for(let k=0;k<=n;k++){const x=195-b+p*k,y=y1-12;s+=`<circle class="luz" cx="${x}" cy="${y}" r="4.6" fill="${cor[(k+i)%4]}" style="--a:${((k*7+i*3)%10)*-.27}s"/>`}});
+s+=`<circle id="halo" cx="195" cy="56" r="88" fill="url(#h)"/><path id="estrela" fill="#ffc437" d="M195 14l11.500 27.500 29.500 2.500-22.500 19.500 7 29-25.500-15.500-25.500 15.500 7-29-22.500-19.500 29.500-2.500z"/><path fill="#fff" opacity=".35" d="M195 14l11.500 27.500L195 58z"/>`;
+$('#pinheiro').innerHTML=s;
+
+/* ---------- bolinhas ---------- */
+const FILAS=[[164,1,0],[240,2,72],[322,3,66],[404,4,62],[484,4,71],[564,5,64],[640,5,70]],POS=[];
+FILAS.forEach(([y,n,p])=>{for(let i=0;i<n;i++){const u=i-(n-1)/2;POS.push([195+u*p,y+(n>2?-Math.abs(u)*3:0)+(i%2?5:-3)])}});
+const cena=$('#cena'),ultimo=$('#ultimo'),CH='arvore-karini-vistas';let vistas=new Set();
+try{vistas=new Set(JSON.parse(localStorage.getItem(CH)||'[]'))}catch(e){}
+const RC=['#ffc437','#38b8a9','#fff','#d2352b'];
+const bolas=MOMENTOS.map((m,i)=>{const b=document.createElement('button');b.className='bola'+(vistas.has(m.id)?' vista':'');b.style.cssText=`left:${POS[i][0]/3.9}%;top:${POS[i][1]/7.62}%;--c:${RC[i%4]};--t:${i*.05}s;background-image:url(fotos/b-${m.capa}.jpg)`;b.setAttribute('aria-label',`${m.data}: ${m.titulo}`);b.onclick=()=>abre(i);cena.insertBefore(b,ultimo);return b});
+const dica=()=>{const f=MOMENTOS.length-vistas.size;$('#dica').textContent=cena.classList.contains('apagada')?'Cada bolinha guarda um dia nosso.':f===MOMENTOS.length?'Toque em uma bolinha para abrir.':f>1?`Faltam ${f} bolinhas.`:f===1?'Falta 1 bolinha.':'Agora olha embaixo da árvore.';ultimo.classList.toggle('pronto',!f)};
+const acende=()=>{cena.classList.remove('apagada');$('#acender').hidden=true;ultimo.hidden=false;dica()};
+$('#acender').onclick=acende;if(vistas.size)acende();dica();
+
+/* ---------- visor ---------- */
+const ver=$('#ver'),rolo=$('#rolo');let atual=0;
+const abre=i=>{atual=(i+MOMENTOS.length)%MOMENTOS.length;const m=MOMENTOS[atual];$('#vdata').textContent=m.data;$('#vtit').textContent=m.titulo;$('#vtxt').textContent=m.texto;
+  rolo.replaceChildren(...m.fotos.map(f=>{const g=document.createElement('figure'),im=new Image();im.src=`fotos/${f}.jpg`;im.alt=`Foto de ${m.data}`;g.append(im);return g}));rolo.scrollLeft=0;
+  $('#pontos').innerHTML=m.fotos.length>1?m.fotos.map((_,k)=>`<i class="${k?'':'on'}"></i>`).join(''):'';$('.conta').scrollTop=0;
+  vistas.add(m.id);bolas[atual].classList.add('vista');try{localStorage.setItem(CH,JSON.stringify([...vistas]))}catch(e){}dica();if(!ver.open)ver.showModal()};
+rolo.addEventListener('scroll',()=>{const k=Math.round(rolo.scrollLeft/rolo.clientWidth);$$('#pontos i').forEach((p,j)=>p.classList.toggle('on',j===k))},{passive:true});
+$('#vfecha').onclick=()=>ver.close();$('#vant').onclick=()=>abre(atual-1);$('#vprox').onclick=()=>abre(atual+1);
+const carta=$('#carta');ultimo.onclick=()=>{carta.showModal();carta.scrollTop=0};$('#cfecha').onclick=()=>carta.close();
+
+/* ---------- caixinha de música: Noite Feliz (Gruber, 1818) ---------- */
+const N={C:0,D:2,E:4,F:5,G:7,A:9,B:11},hz=n=>440*2**((N[n[0]]+12*(+n[1]+1)-69)/12);
+const MEL='G5 1.5,A5 .5,G5 1,E5 3,G5 1.5,A5 .5,G5 1,E5 3,D6 2,D6 1,B5 3,C6 2,C6 1,G5 3,A5 2,A5 1,C6 1.5,B5 .5,A5 1,G5 1.5,A5 .5,G5 1,E5 3,A5 2,A5 1,C6 1.5,B5 .5,A5 1,G5 1.5,A5 .5,G5 1,E5 3,D6 2,D6 1,F6 1.5,D6 .5,B5 1,C6 3,E6 3,C6 1,G5 1,E5 1,G5 1.5,F5 .5,D5 1,C5 6'.split(',').map(x=>x.split(' '));
+const ACO='C C C C G G C C F F C C F F C C G G C C C G C C'.split(' '),TRI={C:['C4','G4','E5'],G:['G3','D4','B4'],F:['F3','C4','A4']};
+let ctx,vol,rel;const Q=.62;
+const plim=(f,t,g)=>[[1,1,1.7],[2,.28,.9],[5.4,.07,.25]].forEach(([k,a,d])=>{const o=ctx.createOscillator(),e=ctx.createGain();o.frequency.value=f*k;e.gain.setValueAtTime(0,t);e.gain.linearRampToValueAtTime(g*a,t+.006);e.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(e).connect(vol);o.start(t);o.stop(t+d+.05)});
+const volta=t0=>{let t=t0;MEL.forEach(([n,d])=>{plim(hz(n),t,.2);t+=d*Q});ACO.forEach((c,i)=>TRI[c].forEach((n,k)=>plim(hz(n),t0+(i*3+k)*Q,.055)));rel=setTimeout(()=>volta(t),(t-ctx.currentTime-1)*1000)};
+const som=$('#som');const toca=()=>{try{ctx=new (window.AudioContext||window.webkitAudioContext)();vol=ctx.createGain();vol.gain.value=.55;vol.connect(ctx.destination);volta(ctx.currentTime+.9);som.hidden=false}catch(e){}};
+som.onclick=()=>{const on=som.getAttribute('aria-pressed')==='true';som.setAttribute('aria-pressed',String(!on));on?ctx.suspend():ctx.resume()};
+document.addEventListener('visibilitychange',()=>{if(ctx&&som.getAttribute('aria-pressed')==='true')document.hidden?ctx.suspend():ctx.resume()});
+
+/* ---------- abrir ---------- */
+$('#abrir').onclick=()=>{$('#presente').classList.add('aberto');if(!ctx)toca();setTimeout(()=>$('#historia .cap').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}),1150)};
+}
+</script>
+</body>
+</html>
